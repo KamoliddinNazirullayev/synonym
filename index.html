@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synonym performance marketing agentligi</title>
+<meta name="claude:search" content="Synonym performance marketing agentligining bir sahifali sayti. Xizmatlar tizimi, sifatli lid narxi kalkulyatori, natijalar va so'rov formasi bor. Minimal, qora va iliq oq rangdagi liquid dizayn.">
+<meta name="description" content="Synonym — reklama, lid sifati va sotuv voronkasini bitta tizim sifatida boshqaradigan performance marketing agentligi.">
+<meta name="theme-color" content="#11111B">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Manrope:wght@400;500;700&display=swap">
+<!-- Meta Pixel kodini shu yerga qo'ying -->
+<style>
+:root{--ink:#11111B;--warm:#F0EEE9;--soft:rgba(240,238,233,.68);--line:rgba(240,238,233,.16);--glass:rgba(240,238,233,.055);--d:'Jost','Futura','Century Gothic',sans-serif;--b:'Manrope',system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--warm);font:400 17px/1.65 var(--b);overflow-x:hidden}
+h1,h2,h3{font-family:var(--d);font-weight:500;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,58px);letter-spacing:-.015em;max-width:17ch}
+h3{font-size:22px}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 40px);margin:auto}
+section{padding:clamp(72px,10vw,140px) 0;scroll-margin-top:60px}
+.lead{color:var(--soft);max-width:58ch;margin-top:20px}
+.btn{display:inline-block;border:0;border-radius:99px;background:var(--warm);color:var(--ink);font:700 15px var(--b);padding:15px 28px;text-decoration:none;cursor:pointer;transition:border-radius .5s,transform .3s}
+.btn:hover{border-radius:42% 58% 45% 55%/60% 45% 55% 40%;transform:translateY(-2px)}
+.btn.ghost{background:var(--glass);color:var(--warm);box-shadow:inset 0 0 0 1px var(--line)}
+.glass{background:linear-gradient(150deg,rgba(240,238,233,.09),rgba(240,238,233,.025));border:1px solid var(--line);border-radius:32px;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
+:focus-visible{outline:2px solid var(--warm);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+header{position:fixed;z-index:9;top:14px;left:0;right:0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 10px 10px 24px;border-radius:99px}
+header svg{width:142px;height:22px;fill:var(--warm);display:block}
+header nav{display:flex;gap:28px;font-size:14px}
+header nav a{text-decoration:none;color:var(--soft)}header nav a:hover{color:var(--warm)}
+header .btn{padding:10px 20px;font-size:14px}
+@media(max-width:760px){header nav{display:none}header svg{width:116px;height:18px}header .wrap{padding-left:18px}}
+
+.hero{position:relative;min-height:min(100svh,880px);display:flex;flex-direction:column;justify-content:flex-end;padding:120px 0 64px;overflow:hidden}
+#liquid{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .wrap{margin:0 auto}
+.hero .copy{position:relative;mix-blend-mode:difference;color:#fff}
+.hero h1{font-size:clamp(40px,7.4vw,100px);letter-spacing:-.03em;max-width:12.5ch}
+.hero p{max-width:46ch;margin:26px 0 32px;font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;position:relative}
+@media(max-width:760px){.hero h1{font-size:clamp(36px,11vw,64px)}}
+
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:48px}
+.calc>div{padding:clamp(22px,4vw,44px)}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:30px}
+.presets button{font:500 14px var(--b);padding:10px 18px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--warm);cursor:pointer}
+.presets button[aria-pressed=true]{background:var(--warm);color:var(--ink)}
+.calc label{display:flex;justify-content:space-between;gap:12px;margin-top:18px}
+.calc output{font-variant-numeric:tabular-nums;font-weight:700}
+input[type=range]{width:100%;accent-color:var(--warm);height:32px}
+.result{background:var(--warm);color:var(--ink);border-radius:32px;display:flex;flex-direction:column;justify-content:center}
+.result strong{font:500 clamp(64px,10vw,128px)/1 var(--d);font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+@media(max-width:760px){.calc{grid-template-columns:1fr}}
+
+ol{list-style:none;margin-top:56px}
+ol li{display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,1.3fr);gap:20px;align-items:baseline;padding:26px 20px;border-top:1px solid var(--line);transition:background .4s,border-radius .4s,color .4s}
+ol li:hover{background:var(--warm);color:var(--ink);border-radius:48px}
+ol .n{font:500 20px var(--d)}
+ol p{opacity:.72}
+@media(max-width:760px){ol li{grid-template-columns:36px 1fr;gap:6px 12px;padding:22px 6px}ol p{grid-column:2}ol li:hover{border-radius:24px}}
+
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:52px}
+.case{padding:30px}
+.case .big{font:500 clamp(44px,5vw,60px)/1 var(--d);margin-top:34px;letter-spacing:-.02em}
+.cap{color:var(--soft);font-size:14px;margin:8px 0 28px}
+dl div{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:14px}
+dt{color:var(--soft)}dd{font-weight:700;font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--soft);margin-top:20px;max-width:75ch}
+@media(max-width:900px){.cases{grid-template-columns:1fr}}
+
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:48px}
+.fit>div{padding:clamp(24px,4vw,44px)}
+.fit ul{margin-top:18px;padding-left:20px}.fit li{margin:12px 0;color:var(--soft)}
+@media(max-width:760px){.fit{grid-template-columns:1fr}}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px);align-items:start}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tags span{border:1px solid var(--line);border-radius:99px;padding:8px 16px;font-size:14px}
+details{border-top:1px solid var(--line);padding:22px 0}
+summary{cursor:pointer;font:500 20px var(--d)}
+details p{color:var(--soft);margin-top:12px}
+
+.final{background:var(--warm);color:var(--ink);border-radius:clamp(32px,7vw,90px) clamp(32px,7vw,90px) 0 0}
+.final .lead{color:rgba(17,17,27,.72)}
+form{display:grid;gap:12px}
+form label{font-size:14px;font-weight:700;display:grid;gap:6px}
+form input,form select,form textarea{width:100%;font:500 16px var(--b);color:var(--ink);background:rgba(17,17,27,.055);border:1px solid rgba(17,17,27,.16);border-radius:18px;padding:14px 18px}
+form .btn{background:var(--ink);color:var(--warm);margin-top:8px}
+.final :focus-visible{outline-color:var(--ink)}
+#status{font-weight:700;font-size:15px}
+#copybox[hidden]{display:none}
+footer{background:var(--warm);color:var(--ink);padding:40px 0 32px}
+footer svg{width:100%;height:auto;aspect-ratio:1152/175;fill:var(--ink);display:block}
+footer p{font-size:13px;margin-top:24px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="390 890 1152 175"><path d="M522.5 948H489C488.5 933 476 924.500 456 924.500C438 924.500 426 930 426 939C426 948 434 954 446 956.500L474 961C504 967 523 984 523 1012C523 1042 496 1059 456 1059C416 1059 390.500 1035 390.500 998.500L424.500 999C425 1015 437 1025.500 456 1025.500C475 1025.500 488 1020 488 1010C488 1002 480 996 466 993.500L440 989.500C408 983 390.500 966 390.500 940.500C390.500 910 417 890.500 456 890.500C495 890.500 521 913 522.500 948Z"/><path d="M527.5 898H578.5L612 938.5L645 898H696L631 976V1059H592.500V976ZM699 898L806 980V898H844.500V1059L737.500 980.500V1059H699ZM1009.500 898L1116 980V898H1154.500V1059L1048 980.500V1059H1009.500ZM1158 898H1209L1242 938.500L1275.500 898H1326L1261.500 976V1059H1223V976ZM1331 898L1416 953L1502 898V1059H1463.500V968.500L1416 999L1369.500 968.500V1059H1331ZM1507 1024H1542V1059H1507Z"/><path fill-rule="evenodd" d="M844 981.500a83 83 0 1 0 166 0a83 83 0 1 0-166 0ZM878.700 981.500a48.300 48.300 0 1 0 96.600 0a48.300 48.300 0 1 0-96.600 0Z"/></symbol></svg>
+<header><div class="wrap glass">
+<a href="#top" aria-label="Synonym — bosh sahifa"><svg><use href="#logo"/></svg></a>
+<nav><a href="#tizim">Tizim</a><a href="#natijalar">Natijalar</a><a href="#haqimizda">Biz haqimizda</a></nav>
+<a class="btn" href="#ariza">Ariza qoldirish</a>
+</div></header>
+
+<main id="top">
+<div class="hero">
+<canvas id="liquid" aria-hidden="true"></canvas>
+<div class="wrap copy">
+<h1>Marketing va sotuv sinonim bo'lishi kerak</h1>
+<p>Synonym reklama, lid sifati va sotuv voronkasini bitta tizim sifatida boshqaradigan performance marketing agentligi.</p>
+</div>
+<div class="wrap cta"><a class="btn" href="#ariza">Loyihani muhokama qilish</a><a class="btn ghost" href="#tizim">Qanday ishlashimizni ko'rish</a></div>
+</div>
+
+<section><div class="wrap">
+<h2>Arzon lid qimmatga tushishi mumkin</h2>
+<p class="lead">Reklama kabinetida lid narxi past ko'rinsa ham, sotuv bo'limi gaplasha oladigan odam kam bo'lsa, pul behuda ketadi. Raqamlarni o'zgartirib ko'ring.</p>
+<div class="calc">
+<div class="glass">
+<div class="presets"><button type="button" data-c="1" data-q="15" aria-pressed="true">Arzon lid</button><button type="button" data-c="2" data-q="50" aria-pressed="false">Sifatli lid</button></div>
+<label for="cpl">Bitta lid narxi <output id="ocpl"></output></label><input id="cpl" type="range" min="0.3" max="10" step="0.1" value="1">
+<label for="q">Sifatli lidlar ulushi <output id="oq"></output></label><input id="q" type="range" min="5" max="90" step="5" value="15">
+</div>
+<div class="result" aria-live="polite"><p>Bitta sifatli lidning haqiqiy narxi</p><strong id="cpql">$6.67</strong><p id="sum"></p></div>
+</div>
+<p class="note">Misol uchun hisob. Sifatli lid narxi = lid narxi ÷ sifatli lidlar ulushi.</p>
+</div></section>
+
+<section id="tizim"><div class="wrap">
+<h2>Kabinet sozlash emas, mijoz jalb qilish tizimi</h2>
+<p class="lead">Natija to'qqiz bo'g'inga bog'liq. Bittasi uzilsa, qolganiga sarflangan byudjet ham zaiflashadi.</p>
+<ol><li><span class="n">1</span><h3>Mahsulot va bozor tahlili</h3><p>Nimani, kimga va qaysi raqobat sharoitida sotayotganingizni aniqlaymiz.</p></li><li><span class="n">2</span><h3>Auditoriya tadqiqoti</h3><p>Mijoz nimadan qo'rqadi, nimani xohlaydi va nega hozirgacha sotib olmagan.</p></li><li><span class="n">3</span><h3>Offer</h3><p>Taklifni mijoz bir qarashda tushunadigan va solishtira oladigan qilib yig'amiz.</p></li><li><span class="n">4</span><h3>Reklama strategiyasi</h3><p>Byudjet, gipotezalar va o'lchov mezonlarini oldindan belgilaymiz.</p></li><li><span class="n">5</span><h3>Kreativ ishlab chiqarish</h3><p>Ssenariy yozamiz, sizning videolaringiz yoki yangi konsepsiyalar asosida variantlar tayyorlaymiz.</p></li><li><span class="n">6</span><h3>Reklamani boshqarish</h3><p>Meta Ads kampaniyalarini ishga tushiramiz, yetkazish va sarfni nazorat qilamiz.</p></li><li><span class="n">7</span><h3>Lid sifati tahlili</h3><p>Har bir lidni emas, qaysi reklama sifatli lid olib kelganini o'lchaymiz.</p></li><li><span class="n">8</span><h3>CRM va sotuv voronkasi</h3><p>Lidlar yo'qolmasligi uchun integratsiya, statuslar va qayta aloqani tekshiramiz.</p></li><li><span class="n">9</span><h3>Optimizatsiya va masshtab</h3><p>Ishlayotgan bog'lamani kuchaytiramiz, ishlamayotganini to'xtatamiz.</p></li></ol>
+</div></section>
+
+<section id="natijalar"><div class="wrap">
+<h2>Jamoamiz ishlagan loyihalardan</h2>
+<p class="lead">Biz lid sonidan tashqari sifatli lid narxiga qaraymiz.</p>
+<div class="cases"><article class="case glass"><h3>Qurilish</h3><p class="big">~$2.00</p><p class="cap">bitta sifatli lid narxi</p><dl><div><dt>Reklama byudjeti</dt><dd>$8 200</dd></div><div><dt>Lidlar</dt><dd>7 770+</dd></div><div><dt>Lid narxi</dt><dd>$1.06</dd></div><div><dt>Sifatli lid ulushi</dt><dd>~53%</dd></div></dl></article><article class="case glass"><h3>Viza konsaltingi</h3><p class="big">~$3.02</p><p class="cap">bitta sifatli lid narxi</p><dl><div><dt>Reklama byudjeti</dt><dd>$690</dd></div><div><dt>Lidlar</dt><dd>457</dd></div><div><dt>Lid narxi</dt><dd>$1.51</dd></div><div><dt>Sifatli lid ulushi</dt><dd>~50%</dd></div></dl></article><article class="case glass"><h3>Restoran biznesi</h3><p class="big">$4.5–6</p><p class="cap">bitta sifatli lid narxi</p><dl><div><dt>Reklama byudjeti</dt><dd>$8 304</dd></div><div><dt>Lidlar</dt><dd>3 183</dd></div><div><dt>Lid narxi</dt><dd>$2.61</dd></div></dl></article></div>
+<p class="note">Jamoaning oldingi loyihalaridagi tarixiy ko'rsatkichlar. Sifatli lid narxi taxminiy hisoblangan. Natija nisha, mavsum, byudjet va sotuv jarayoniga qarab farq qiladi va kafolat hisoblanmaydi.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>Har bir biznesga ham mos emasmiz</h2>
+<div class="fit">
+<div class="glass"><h3>Mos kelamiz, agar</h3><ul><li>mahsulotingiz allaqachon sotilayotgan bo'lsa</li><li>lidlarga javob beradigan xodim yoki sotuv bo'limi bo'lsa</li><li>lid sifati bo'yicha ma'lumot ulashishga tayyor bo'lsangiz</li><li>gipotezalarni sinashga byudjet va vaqt ajratsangiz</li></ul></div>
+<div class="glass"><h3>Hozircha mos emasmiz, agar</h3><ul><li>bir haftada kafolatlangan sotuv kutsangiz</li><li>faqat eng arzon lid kerak bo'lsa</li><li>qo'ng'iroqlar javobsiz qolsa</li><li>mahsulotga talab hali tekshirilmagan bo'lsa</li></ul></div>
+</div>
+</div></section>
+
+<section id="haqimizda"><div class="wrap two">
+<div>
+<h2>Synonym kim?</h2>
+<p class="lead">Targeting va performance marketing agentligi. Ta'lim, konsalting, qurilish, turizm va viza xizmatlari, restoran biznesi kabi yo'nalishlarda tajribaga ega jamoa.</p>
+<p class="lead">Ishlaydigan vositalarimiz:</p>
+<div class="tags"><span>Meta Ads</span><span>Conversions API</span><span>amoCRM</span><span>Bitrix24</span><span>Odoo</span><span>Albato</span><span>ManyChat</span><span>Google Sheets</span></div>
+</div>
+<div><details><summary>Sotuvni kafolatlaysizmi?</summary><p>Yo'q. Sotuv reklama bilan birga mahsulot, narx va sotuv bo'limi ishiga ham bog'liq. Biz nimani o'lchashimiz va qaysi ko'rsatkich uchun javob berishimizni ish boshlashdan oldin kelishamiz.</p></details><details><summary>Reklama byudjeti xizmat narxiga kiradimi?</summary><p>Reklama byudjeti Meta'ga to'lanadi va agentlik xizmatidan alohida hisoblanadi.</p></details><details><summary>Bizda CRM yo'q. Boshlasa bo'ladimi?</summary><p>Ha. Boshlanishda lidlarni Google Sheets'da yuritish mumkin. Muhimi, har bir lidning holati belgilab borilsin.</p></details><details><summary>Bizdan nima talab qilinadi?</summary><p>Mahsulot haqida ma'lumot, byudjet, geografiya, mavjud reklama materiallari va lidlar sifati bo'yicha muntazam qayta aloqa.</p></details></div>
+</div></section>
+
+<section class="final" id="ariza"><div class="wrap two">
+<div><h2>Voronkangiz qayerda pul yo'qotayotganini gaplashamiz</h2><p class="lead">Biznesingiz haqida qisqacha yozing. Suhbatda mahsulot, hozirgi reklama va lidlarga ishlov berish jarayonini ko'rib chiqamiz.</p></div>
+<form id="form">
+<label>Ismingiz<input id="name" name="name" autocomplete="name" required></label>
+<label>Telefon raqamingiz<input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+998" required></label>
+<label>Biznes yo'nalishi<input id="niche" name="niche" required></label>
+<label>Oylik reklama byudjeti<select id="budget" name="budget"><option>$500 gacha</option><option>$500–2 000</option><option>$2 000–5 000</option><option>$5 000 dan yuqori</option></select></label>
+<button class="btn" type="submit">Ariza yuborish</button>
+<p id="status" role="status"></p>
+<textarea id="copybox" rows="5" readonly hidden aria-label="Ariza matni"></textarea>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap"><svg role="img" aria-label="Synonym"><use href="#logo"/></svg><p>© 2026 Synonym. Performance marketing agentligi.</p></div></footer>
+
+<script>
+/* SOZLAMALAR: saytni joylashdan oldin to'ldiring */
+const CONFIG={webhook:"",   /* masalan, Albato webhook manzili */
+              telegram:""}; /* username, @ belgisisiz */
+
+const $=id=>document.getElementById(id);
+const presets=[...document.querySelectorAll('.presets button')];
+function calc(){
+  const c=+$('cpl').value,q=+$('q').value,r=c/(q/100);
+  $('ocpl').textContent='$'+c.toFixed(2);$('oq').textContent=q+'%';
+  $('cpql').textContent='$'+r.toFixed(2);
+  const leads=Math.round(1000/c);
+  $('sum').textContent='$1 000 byudjetga '+leads+' ta lid, shundan '+Math.round(leads*q/100)+' tasi sifatli.';
+  presets.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.c===c&&+b.dataset.q===q));
+}
+presets.forEach(b=>b.onclick=()=>{$('cpl').value=b.dataset.c;$('q').value=b.dataset.q;calc()});
+$('cpl').oninput=$('q').oninput=calc;calc();
+
+$('form').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const d=new FormData(e.target),s=$('status'),box=$('copybox');
+  const text=`Yangi ariza\nIsm: ${d.get('name')}\nTelefon: ${d.get('phone')}\nYo'nalish: ${d.get('niche')}\nByudjet: ${d.get('budget')}`;
+  if(CONFIG.webhook){
+    s.textContent='Yuborilmoqda…';
+    try{
+      await fetch(CONFIG.webhook,{method:'POST',mode:'no-cors',body:new URLSearchParams(d)});
+      s.textContent="Ariza yuborildi. Siz bilan bog'lanamiz.";e.target.reset();
+      if(window.fbq)fbq('track','Lead');return;
+    }catch(_){s.textContent="Ariza yuborilmadi. Internetni tekshirib, qayta urinib ko'ring.";return}
+  }
+  box.value=text;box.hidden=false;box.select();
+  if(CONFIG.telegram){
+    s.innerHTML='Matnni nusxalab, <a target="_blank" rel="noopener" href="https://t.me/'+CONFIG.telegram+'">Telegram orqali yuboring</a>.';
+  }else s.textContent="Forma hali ulanmagan, ariza yuborilmadi. Matnni nusxalab oling.";
+});
+
+/* Liquid fon */
+(()=>{
+const cv=$('liquid'),gl=cv.getContext('webgl');if(!gl)return;
+const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o};
+const p=gl.createProgram();
+gl.attachShader(p,sh(35633,'attribute vec2 a;void main(){gl_Position=vec4(a,0,1);}'));
+gl.attachShader(p,sh(35632,`precision highp float;uniform vec2 r,m;uniform float t;
+float ball(vec2 p,vec2 c,float s){vec2 d=p-c;return s*s/(dot(d,d)+.0016);}
+float field(vec2 p){
+ float w=r.x/r.y;bool n=w<.9;
+ vec2 o=n?vec2(w*.6,.775):vec2(w*.75,.53);float k=n?.42:.92;
+ p+=.018*vec2(sin(p.y*7.+t*.7),cos(p.x*6.+t*.6));
+ float f=ball(p,o+k*vec2(.05*sin(t*.5),.04*cos(t*.4)),k*.165);
+ f+=ball(p,o+k*vec2(.33*cos(t*.33),.26*sin(t*.41)),k*.095);
+ f+=ball(p,o+k*vec2(-.31*sin(t*.29),-.25*cos(t*.37)),k*.10);
+ f+=ball(p,o+k*vec2(.12*sin(t*.47+2.),.3*cos(t*.23)),k*.07);
+ f+=ball(p,m,k*.07);return f;}
+void main(){
+ vec2 p=gl_FragCoord.xy/r.y;float e=2./r.y;
+ float f=min(field(p),4.);
+ vec2 g=f<3.9?vec2(field(p+vec2(e,0))-f,field(p+vec2(0,e))-f)/e:vec2(0.);
+ float a=smoothstep(1.,1.+length(g)*e,f);
+ float depth=clamp((f-1.)*.9,0.,1.);
+ vec3 n=normalize(vec3(-g/(length(g)+6.)*(1.3-depth),depth+.25));
+ float light=max(dot(n,normalize(vec3(-.5,.7,.6))),0.);
+ vec3 ink=vec3(.067,.067,.106),warm=vec3(.941,.933,.914);
+ vec3 c=mix(ink,warm,.42+.58*light)+pow(light,18.)*.25;
+ ink+=warm*.07*smoothstep(.35,1.,f);
+ gl_FragColor=vec4(mix(ink,c,a),1);}`));
+gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))return;gl.useProgram(p);
+gl.bindBuffer(34962,gl.createBuffer());gl.bufferData(34962,new Float32Array([-1,-1,3,-1,-1,3]),35044);
+gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,5126,false,0,0);
+const [R,M,T]=['r','m','t'].map(n=>gl.getUniformLocation(p,n));
+let mx=-9,my=-9,tx=-9,ty=-9,seen=true;
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function draw(ms){
+  const s=Math.min(devicePixelRatio||1,1.5),w=cv.clientWidth*s|0,h=cv.clientHeight*s|0;
+  if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h;gl.viewport(0,0,w,h)}
+  mx+=(tx-mx)*.07;my+=(ty-my)*.07;
+  gl.uniform2f(R,w,h);gl.uniform2f(M,mx,my);gl.uniform1f(T,ms/1000+4);gl.drawArrays(4,0,3);
+}
+function loop(ms){if(seen)draw(ms);requestAnimationFrame(loop)}
+cv.parentElement.addEventListener('pointermove',e=>{const b=cv.getBoundingClientRect();tx=(e.clientX-b.left)/b.height;ty=1-(e.clientY-b.top)/b.height;if(mx<-8){mx=tx;my=ty}});
+new IntersectionObserver(x=>seen=x[0].isIntersecting).observe(cv);
+if(still){draw(0);addEventListener('resize',()=>draw(0))}else requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
