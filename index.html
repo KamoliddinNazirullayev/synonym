@@ -287,7 +287,7 @@ h1 em,h2 em{font-family:'Instrument Serif','Times New Roman',serif;font-style:it
 <script>
 /* SOZLAMALAR: saytni joylashdan oldin to'ldiring */
 const CONFIG={webhook:"",   /* masalan, Albato webhook manzili */
-              telegram:"KamoliddinNazirullayev"}; /* username, @ belgisisiz */
+              telegram:""}; /* username, @ belgisisiz */
 
 const $=id=>document.getElementById(id);
 const presets=[...document.querySelectorAll('.presets button')];
@@ -314,14 +314,10 @@ $('form').addEventListener('submit',async e=>{
       if(window.fbq)fbq('track','Lead');return;
     }catch(_){s.textContent="Ariza yuborilmadi. Internetni tekshirib, qayta urinib ko'ring.";return}
   }
-  if(CONFIG.telegram){
-    const url='https://t.me/'+CONFIG.telegram+'?text='+encodeURIComponent(text);
-    box.value=text;box.hidden=false;
-    s.innerHTML='Telegramda <b>Yuborish</b> tugmasini bosing, shunda ariza bizga yetib keladi. <a href="'+url+'">Telegram ochilmadimi?</a>';
-    location.href=url;return;
-  }
   box.value=text;box.hidden=false;box.select();
-  s.textContent="Forma hali ulanmagan, ariza yuborilmadi. Matnni nusxalab oling.";
+  if(CONFIG.telegram){
+    s.innerHTML='Matnni nusxalab, <a target="_blank" rel="noopener" href="https://t.me/'+CONFIG.telegram+'">Telegram orqali yuboring</a>.';
+  }else s.textContent="Forma hali ulanmagan, ariza yuborilmadi. Matnni nusxalab oling.";
 });
 
 /* Tayyorlik testi */
